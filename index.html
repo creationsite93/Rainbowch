@@ -28,7 +28,6 @@
                 <div class="w-10 h-10 bg-gradient-to-br from-pink-500 to-yellow-400 rounded-2xl flex items-center justify-center text-3xl">🌈</div>
                 <h1 class="heading-font text-3xl rainbow-text">RAINBOWCH</h1>
             </div>
-            <button onclick="showBookingModal()" class="px-6 py-2 bg-yellow-400 text-black font-bold rounded-3xl">RÉSERVER</button>
         </div>
     </nav>
 
@@ -41,7 +40,10 @@
                 </h1>
                 <p class="text-2xl text-yellow-400">17 avril 2026 • Dès 20h • 89 CHF</p>
                 <p class="text-xl text-zinc-300">Boissons • Mignardises • Musique • Plusieurs chambres privées</p>
-                <button onclick="showBookingModal()" class="px-10 py-5 bg-yellow-400 text-black font-bold text-xl rounded-3xl">RÉSERVER MA PLACE MAINTENANT</button>
+                <a href="https://buy.stripe.com/test_3cIfZgbyNgzkfKq56L38400" 
+                   class="inline-block px-10 py-5 bg-yellow-400 text-black font-bold text-xl rounded-3xl">
+                    RÉSERVER MA PLACE MAINTENANT
+                </a>
             </div>
             <div class="text-center text-8xl">🎭🌈</div>
         </div>
@@ -49,41 +51,4 @@
 
     <section class="max-w-7xl mx-auto px-6 py-20">
         <h2 class="text-5xl heading-font text-center mb-12">TA SOIRÉE</h2>
-        <div class="max-w-md mx-auto bg-zinc-900 rounded-3xl overflow-hidden border border-yellow-400/30">
-            <div class="h-2 bg-gradient-to-r from-pink-500 to-yellow-400"></div>
-            <div class="p-8">
-                <div class="flex justify-between"><div class="bg-zinc-800 px-4 py-1 rounded-3xl">Bienne</div><div>17 AVRIL 2026 • 20h</div></div>
-                <h3 class="text-4xl font-bold mt-6">SOIRÉE MASQUÉE</h3>
-                <p class="text-zinc-400 mt-3">Boissons • Mignardises • Musique • Plusieurs chambres privées</p>
-                <div class="mt-8 flex justify-between items-center">
-                    <div class="text-4xl font-bold">89 <span class="text-sm text-zinc-400">CHF</span></div>
-                    <button onclick="showBookingModal()" class="px-10 py-4 bg-yellow-400 text-black font-bold rounded-3xl">RÉSERVER</button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- MODAL RÉSERVATION (avec ton vrai lien Formspree) -->
-    <div id="bookingModal" class="hidden fixed inset-0 bg-black/90 flex items-center justify-center z-50">
-        <div class="bg-zinc-900 rounded-3xl w-full max-w-md mx-4 p-8">
-            <h3 class="text-3xl font-bold mb-6">Réserve ta place</h3>
-            <form action="https://formspree.io/f/xdappwzw" method="POST">
-                <input type="hidden" name="_subject" value="Nouvelle réservation - Soirée Masquée Bienne">
-                <div class="space-y-5">
-                    <input type="text" name="nom" placeholder="Nom complet" required class="w-full px-6 py-4 bg-black border border-zinc-700 rounded-2xl">
-                    <input type="email" name="email" placeholder="Ton email" required class="w-full px-6 py-4 bg-black border border-zinc-700 rounded-2xl">
-                    <input type="tel" name="telephone" placeholder="Téléphone" class="w-full px-6 py-4 bg-black border border-zinc-700 rounded-2xl">
-                    <input type="number" name="places" value="1" min="1" class="w-full px-6 py-4 bg-black border border-zinc-700 rounded-2xl">
-                    <button type="submit" class="w-full py-6 bg-gradient-to-r from-pink-500 to-yellow-400 text-black font-bold text-xl rounded-3xl">PAYER 89 CHF PAR PLACE</button>
-                </div>
-            </form>
-            <button onclick="hideBookingModal()" class="mt-4 text-zinc-400 w-full">Fermer</button>
-        </div>
-    </div>
-
-    <script>
-        function showBookingModal() { document.getElementById('bookingModal').classList.remove('hidden'); }
-        function hideBookingModal() { document.getElementById('bookingModal').classList.add('hidden'); }
-    </script>
-</body>
-</html>
+        <div class="max-w-md mx-auto bg-zinc-
